@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>edu.rutmiit.demo</groupId>
-	<artifactId>books-api-contract</artifactId>
+	<artifactId>med-api-contract</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>books-api-contract</name>
-	<description>books-api-contract</description>
+	<name>med-api-contract</name>
+	<description>med-api-contract</description>
 	<url/>
 	<licenses>
 		<license/>
